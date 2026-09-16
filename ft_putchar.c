@@ -1,21 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   convert_hexadecimal.c                              :+:      :+:    :+:   */
+/*   ft_putchar.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: nd-abreu <nd-abreu@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/06/06 18:54:32 by nd-abreu          #+#    #+#             */
-/*   Updated: 2026/06/06 19:16:29 by nd-abreu         ###   ########.fr       */
+/*   Created: 2026/06/08 22:14:49 by nd-abreu          #+#    #+#             */
+/*   Updated: 2026/06/10 17:48:50 by nd-abreu         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	convert_hexadecimal(unsigned unt n, int is_lowercase)
+int	ft_putchar(char c)
 {
-	int	count;
-
-	count = 0;
-	if (n >= 16)
-		count += convert_hexadecimal(
+	return (write(1, &c, 1));
+}
